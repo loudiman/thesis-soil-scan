@@ -1,0 +1,31 @@
+.page {
+  display: flex;
+  height: 100%;
+  gap: var(--space-4);
+  padding: var(--space-4);
+}
+
+.pane {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+  font-family: var(--font-display);
+}
+
+.paneLeft {
+  flex: 2;
+}
+
+.paneCenter {
+  flex: 1.2;
+}
+
+.paneRight {
+  flex: 1;
+}

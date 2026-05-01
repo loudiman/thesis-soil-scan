@@ -29,3 +29,16 @@ data/
 # OS
 .DS_Store
 Thumbs.db
+
+# MCP config (contains API keys)
+.mcp.json
+
+# Claude Code local settings
+.claude/
+
+# Node
+node_modules/
+frontend/dist/
+
+# SQLite DB
+*.db
